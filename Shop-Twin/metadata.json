@@ -1,0 +1,6 @@
+{
+  "name": "Shop Twin",
+  "description": "All-in-one platform for small businesses with inventory predictive forecasting, product profitability matrix, GST invoicing & tax reports, What-If decision simulator, CRM & SOPs knowledge base, B2B network, and AI advertising engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
